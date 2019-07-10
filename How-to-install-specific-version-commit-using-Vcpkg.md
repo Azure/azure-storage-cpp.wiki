@@ -7,8 +7,6 @@ vcpkg_from_github(
     REF v6.0.0
     SHA512 e568c3c3fd10a688b4d2491987998b1e133e54853fbf94a238a0cc3955dfd4d68bedf79a0e30bb5f30e8dd3c2bf41999d7c8658571b7dca9a4058140258ca314
     HEAD_REF master
-    PATCHES
-        ${CMAKE_CURRENT_LIST_DIR}/pplx-do-while.patch
 )
 ```
 Change it to
@@ -19,8 +17,6 @@ vcpkg_from_github(
     REF <Commit ID/tag>
     SHA512 <SHA512 for the commit you want>
     HEAD_REF <The branch/head you needed>
-    PATCHES
-        ${CMAKE_CURRENT_LIST_DIR}/pplx-do-while.patch
 )
 ```
 3.	Remove azure-storage-cpp and re-install.
